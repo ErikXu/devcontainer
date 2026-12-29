@@ -9,7 +9,8 @@
     
 	"mounts": [
 		"source=/root/.ssh,target=/root/.ssh,type=bind,consistency=cached",
-		"source=/root/.codex,target=/root/.codex,type=bind,consistency=cached"
+		"source=/root/.codex,target=/root/.codex,type=bind,consistency=cached",
+		"source=/root/workspace,target=/root/workspace,type=bind,consistency=cached"
 	],
 
 	// Features to add to the dev container. More info: https://containers.dev/features.
