@@ -7,9 +7,10 @@
 
     "runArgs": ["--privileged"],
     
-    "mounts": [
-        "source=/root,target=/root,type=bind,consistency=cached"
-    ]
+	"mounts": [
+		"source=/root/.ssh,target=/root/.ssh,type=bind,consistency=cached",
+		"source=/root/.codex,target=/root/.codex,type=bind,consistency=cached"
+	],
 
 	// Features to add to the dev container. More info: https://containers.dev/features.
 	// "features": {},
@@ -24,5 +25,5 @@
 	// "customizations": {},
 
 	// Uncomment to connect as root instead. More info: https://aka.ms/dev-containers-non-root.
-	// "remoteUser": "root"
+	"remoteUser": "root"
 }
